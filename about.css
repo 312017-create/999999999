@@ -1,0 +1,44 @@
+/* About 頁面專屬樣式 */
+.news2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.news2 img {
+    max-width: 100%;
+    height: auto;
+    margin-top: 15px;
+}
+
+.see1, .see2 {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.re1, .re2, .re3, .re4 {
+    width: 48%;
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 15px;
+    border-radius: 15px;
+    box-sizing: border-box;
+}
+
+.re1 img, .re2 img, .re3 img, .re4 img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* RWD */
+@media (max-width: 768px) {
+    .see1, .see2 {
+        flex-direction: column;
+    }
+    
+    .re1, .re2, .re3, .re4 {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+}
